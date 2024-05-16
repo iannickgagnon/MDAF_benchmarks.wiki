@@ -1,3 +1,3 @@
 Welcome to the MDAF-objective-function wiki!
 
-![](./doc/img/logo_top.png)
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/ackley_demo.png" width="1000"/>
