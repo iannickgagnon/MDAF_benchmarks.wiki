@@ -19,6 +19,10 @@ Here is a link to a Desmos version I created : https://www.desmos.com/3d/wnvkpux
 3. **Search space**: Typically, it is evaluated over $\[-5.12, 5.12\]$ for each dimension.
 4. **Smoothness**: The function is smooth and differentiable, which is advantageous for gradient-based optimization methods.
 
+## Discussion
+
+This function is trivial for gradient-based optimizers, but not for others. As such, it can be used to measure how well an algorithm does compared to a gradient-based alternative. Similarly, a baseline can be established to quantitatively assess the exploration-exploitation properties of algorithms.
+
 ## Sources
 
 The Sphere function is a well-known mathematical function used in optimization literature. More information can be found in relevant optimization textbooks and research papers.
