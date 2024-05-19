@@ -21,6 +21,10 @@ Here is a link to a Desmos version I created : https://www.desmos.com/3d/jfqx9ev
 
 It is interesting to note that the values ± 32.768 don't have any special intrinsic meaning. Instead, it is an artifact of the fixed-point arithmetic that was prevalent on older computers. In such systems, each coordinate could fit in a 16-bit signed integer, allowing efficient representation and computation within this range.
 
+## Discussion
+
+The Ackley function is useful for evaluating the performance of optimization algorithms in terms of their ability to escape local minima and explore the search space. Its highly multimodal landscape presents a significant challenge for many optimization techniques, especially those that rely on local search heuristics. Algorithms that can effectively navigate the rugged terrain of the Ackley function are likely to perform well on a variety of real-world optimization problems.
+
 ## Sources
 
 This function was introduced in David Ackley's PhD dissertation titled _A Connectionist Machine for Genetic Hill Climbing_ in 1987. His personal home page can be found here : https://www.cs.unm.edu/~ackley/.
