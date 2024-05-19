@@ -8,7 +8,7 @@ Where \(d\) corresponds to the number of dimensions (`Rosenbrock.dimensionality`
 
 ## Visualization : `Rosenbrock().visualize()`
 
-Here is a link to a Desmos version I created: https://www.desmos.com/calculator/abcdefg
+Here is a link to a Desmos version we created (note: it is scaled for better visibility): https://www.desmos.com/3d/siewparbrw
 
 <img src="https://example.com/rosenbrock_demo.png" width="1000">
 
@@ -21,7 +21,9 @@ Here is a link to a Desmos version I created: https://www.desmos.com/calculator/
 
 ## Discussion
 
-The Rosenbrock function is often used to test the performance of optimization algorithms, especially in terms of their ability to handle non-convexity and narrow, curved valleys. It poses a significant challenge for many algorithms due to its complex structure and the difficulty of converging to the global minimum. As such, it serves as an important benchmark for comparing the effectiveness of different optimization methods.
+The Rosenbrock function is often used to test the performance of optimization algorithms, especially in terms of their ability to handle non-convexity and narrow, curved valleys. Algorithms tend to find the valley rather easily, but then progress slowly or fail due to a weak gradient.
+
+Finally, the position of it's global minimum (i.e. $\<1,...,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
 
 ## Sources
 
