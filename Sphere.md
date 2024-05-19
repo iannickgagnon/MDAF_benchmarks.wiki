@@ -21,7 +21,7 @@ Here is a link to a Desmos version I created : https://www.desmos.com/3d/wnvkpux
 
 ## Discussion
 
-This function is trivial for gradient-based optimizers, but not for others. As such, it can be used to measure how well an algorithm does compared to a gradient-based alternative. Similarly, a baseline can be established to quantitatively assess the exploration-exploitation properties of various algorithms.
+This function is trivial for gradient-based optimizers, but not necessarily for others. As such, it can be used to measure how well an algorithm does compared to a gradient-based alternative. Similarly, a baseline can be established to quantitatively assess the exploration-exploitation properties of various algorithms.
 
 ## Sources
 
