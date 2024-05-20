@@ -23,7 +23,7 @@ Here is a link to an interactive Desmos version we created: [Desmos Bukin No. 6]
 
 ## Discussion
 
-This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's pronounced seesaw-like ups and downs, which can easily trap greedy algorithms.
+This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's seesaw-like ups and downs, which can easily trap greedy algorithms.
 
 Finally, the position of it's global minimum (i.e., $\<-10,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
 
