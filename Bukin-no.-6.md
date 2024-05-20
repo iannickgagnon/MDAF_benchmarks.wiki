@@ -17,7 +17,7 @@ Here is a link to a Desmos version we created: [Desmos Bukin No. 6](https://www.
 
 ## Features
 
-1. **Non-convexity**: The function has alternating high and low regions near the global minimum inside a narrow valley.
+1. **Non-convexity**: The function has alternating high and low regions near the global minimum inside a narrow valley. Finding the valley is trivial, but converging to the global minimum is challenging.
 2. **Global minimum**: The global minimum is located at $f\(x^{*}=\<-10, 1\>\)=0$.
 4. **Discontinuous derivative**: The function has a discontinuous derivative (e.g., the absolute values cannot be differentiated at their peaks), which poses a challenge for gradient-based optimization methods.
 
