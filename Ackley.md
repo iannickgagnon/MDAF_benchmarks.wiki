@@ -6,9 +6,11 @@ $$ f(\vec{x}) = -A \exp\left(-B \sqrt{\frac{1}{d} \sum_{i=1}^{d} x_i^2}\right) -
 
 The default values $\(A = 20\)$, $\(B = 0.2\)$, and $\(C = 2\pi\)$, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Ackley.dimensionality`) is 2.
 
-## Visualization : `Ackley().visualize()`
+## Visualization
 
 Here is a link to a Desmos version I created : https://www.desmos.com/3d/jfqx9ev8fz
+
+`Ackley().visualize()`
 
 <img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/ackley_demo.png" width="1000">
 
