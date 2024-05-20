@@ -1,6 +1,6 @@
 ## Description
 
-The Bukin function No. 6 is a well-known benchmark function for testing optimization algorithms. It is mathematically defined as:
+The Bukin function No. 6 function is part of a group of functions (see Sources) and is a well-known benchmark for testing optimization algorithms. It is mathematically defined as:
 
 $$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 
@@ -22,6 +22,8 @@ Here is a link to a Desmos version we created: [Desmos Bukin No. 6](https://www.
 ## Discussion
 
 This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's pronounced seesaw-like ups and downs, which can easily trap greedy algorithms.
+
+Finally, the position of it's global minimum (i.e., $\<-10,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
 
 ## Sources
 
