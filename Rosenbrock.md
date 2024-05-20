@@ -8,7 +8,7 @@ Where \(d\) corresponds to the number of dimensions (`Rosenbrock.dimensionality`
 
 ## Visualization
 
-Here is a link to a Desmos version we created (note: it is scaled for better visibility): https://www.desmos.com/3d/siewparbrw
+Here is a link to an interactive Desmos version we created (note: it is scaled for better visibility): https://www.desmos.com/3d/siewparbrw
 
 `Rosenbrock().visualize()`
 
