@@ -7,9 +7,11 @@ $$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 The function is defined in a two-dimensional space, and is typically evaluated over $x$ $\epsilon$ $[-15, 5]$, $y$ $\epsilon$ $[-3, 3]$.
 
 
-## Visualization : `Bukin6().visualize()`
+## Visualization
 
 Here is a link to a Desmos version we created: [Desmos Bukin No. 6](https://www.desmos.com/3d/zccrgkwmpi)
+
+`Bukin6().visualize()`
 
 ![Bukin No. 6](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/bukin6_demo.png)
 
