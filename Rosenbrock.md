@@ -15,15 +15,15 @@ Here is a link to a Desmos version we created (note: it is scaled for better vis
 ## Features
 
 1. **Non-convexity**: The function has a narrow, curved valley containing the global minimum. Finding the valley is trivial, but converging to the global minimum is challenging.
-2. **Global minimum**: The global minimum is located at $\( f(x^{*}=\<1,...,1\>\)=0 \)$.
-3. **Search space**: Typically, it is evaluated over $\([-5, 10]\)$ for each dimension.
+2. **Global minimum**: The global minimum is located at $f\(x^{*}=\<1,...,1\>\)=0$.
+3. **Search space**: Typically, it is evaluated over $\[-5, 10\]$ for each dimension.
 4. **Smoothness**: The function is smooth and differentiable, which is advantageous for gradient-based optimization methods.
 
 ## Discussion
 
 The Rosenbrock function is often used to test the performance of optimization algorithms, especially in terms of their ability to handle non-convexity and narrow, curved valleys. Algorithms tend to find the valley rather easily, but then progress slowly or fail due to a weak gradient.
 
-Finally, the position of it's global minimum (i.e. $\<1,...,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
+Finally, the position of it's global minimum (i.e., $\<1,...,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
 
 ## Sources
 
