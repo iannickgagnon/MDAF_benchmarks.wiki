@@ -8,7 +8,7 @@ Where $d$ corresponds to the number of dimensions (`Sphere.dimensionality`) with
 
 ## Visualization
 
-Here is a link to a Desmos version we created : https://www.desmos.com/3d/wnvkpux9oy
+Here is a link to an interactive Desmos version we created : https://www.desmos.com/3d/wnvkpux9oy
 
 `Sphere().visualize()`
 
