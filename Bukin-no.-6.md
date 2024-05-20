@@ -4,13 +4,13 @@ The Bukin function No. 6 is a well-known benchmark function for testing optimiza
 
 $$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 
-The function is defined in a two-dimensional space, where $x$ belongs to $[-15, -5]$ and $y$ belongs to $[-3, 3]$.
+The function is defined in a two-dimensional space, and is typically evaluated in $[-15, -5]$ for $x$ and $[-3, 3]$ for $y$.
 
-## Visualization : `BukinNo6().visualize()`
+## Visualization : `Bukin6().visualize()`
 
 Here is a link to a Desmos version we created: [Desmos Bukin No. 6](https://www.desmos.com/3d/zccrgkwmpi)
 
-![Bukin No. 6](https://github.com/optimizationbenchmarking/bukin-no6/blob/main/doc/img/bukin6_demo.png)
+![Bukin No. 6](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/bukin6_demo.png)
 
 ## Features
 
