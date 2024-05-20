@@ -10,7 +10,7 @@ Where \(d\) corresponds to the number of dimensions (`Rosenbrock.dimensionality`
 
 Here is a link to a Desmos version we created (note: it is scaled for better visibility): https://www.desmos.com/3d/siewparbrw
 
-<img src="https://example.com/rosenbrock_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo.png" width="1000">
 
 ## Features
 
