@@ -4,7 +4,7 @@ The Bukin function No. 6 is a well-known benchmark function for testing optimiza
 
 $$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 
-The function is defined in a two-dimensional space, and is typically evaluated in $[-15, -5]$ for $x$ and $[-3, 3]$ for $y$.
+The function is defined in a two-dimensional space, and is typically evaluated over $[-15, -5]$ for $x$ and $[-3, 3]$ for $y$.
 
 ## Visualization : `Bukin6().visualize()`
 
