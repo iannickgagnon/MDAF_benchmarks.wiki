@@ -8,9 +8,9 @@ Where $d$ corresponds to the number of dimensions (`Sphere.dimensionality`) with
 
 ## Visualization : `Sphere().visualize()`
 
-Here is a link to a Desmos version I created : https://www.desmos.com/3d/wnvkpux9oy
+Here is a link to a Desmos version we created : https://www.desmos.com/3d/wnvkpux9oy
 
-<img src="https://example.com/sphere_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo.png" width="1000">
 
 ## Features
 
