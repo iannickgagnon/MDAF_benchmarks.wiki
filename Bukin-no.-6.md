@@ -4,7 +4,8 @@ The Bukin function No. 6 is a well-known benchmark function for testing optimiza
 
 $$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 
-The function is defined in a two-dimensional space, and is typically evaluated over $[-15, -5]$ for $x$ and $[-3, 3]$ for $y$.
+The function is defined in a two-dimensional space, and is typically evaluated over $x$ $\epsilon$ $[-15, -5]$, $y$ $\epsilon$ $[-3, 3]$.
+
 
 ## Visualization : `Bukin6().visualize()`
 
@@ -14,15 +15,14 @@ Here is a link to a Desmos version we created: [Desmos Bukin No. 6](https://www.
 
 ## Features
 
-1. **Non-convexity**: The function has a non-convex shape, making it more challenging for optimization algorithms to find the global minimum.
-2. **Global minimum**: The global minimum is located at \( (x^{*}, y^{*}) = (-10, 1) \) where \( f(x^{*}, y^{*}) = 0 \).
-3. **Search space**: The function is evaluated over the range \( x \in [-15, -5] \) and \( y \in [-3, 3] \).
-4. **Discontinuous derivative**: The function has a discontinuous derivative, which poses a challenge for gradient-based optimization methods.
+1. **Non-convexity**: The function has alternating high and low regions near the global minimum inside a narrow valley.
+2. **Global minimum**: The global minimum is located at $f\(x^{*}=\<-10, 1\>\)=0$.
+4. **Discontinuous derivative**: The function has a discontinuous derivative (e.g., the absolute values cannot be differentiated at their peaks), which poses a challenge for gradient-based optimization methods.
 
 ## Discussion
 
-The Bukin function No. 6 is particularly useful for testing the robustness of optimization algorithms, especially those that rely on smooth gradients. Its non-convex nature and the presence of a discontinuous derivative make it a difficult problem for many optimizers. This function is used to evaluate how well algorithms can handle complex landscapes with multiple local minima and sharp changes in gradient.
+This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's pronounced seesaw-like ups and downs, which can easily trap greedy algorithms.
 
 ## Sources
 
-The Bukin function No. 6 is widely used in optimization research and literature. More information can be found in optimization textbooks and research papers.
+Historical information about the Bukin family of functions does not appear to be readily available in the Enlish-speaking literature. However, it can be traced back to a 1997 article by a Russian scientist named A. D. Bukin titled _New Minimization Strategy for Non-Smooth Functions_ : [Bukin (1997).pdf](https://github.com/iannickgagnon/MDAF-objective-function/files/15376990/Bukin.1997.pdf)
