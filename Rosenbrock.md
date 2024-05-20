@@ -6,9 +6,11 @@ $$ f(\vec{x}) = \sum_{i=1}^{d-1} \left[ 100 (x_{i+1} - x_i^2)^2 + (x_i - 1)^2 \r
 
 Where \(d\) corresponds to the number of dimensions (`Rosenbrock.dimensionality`) with a default value of 2.
 
-## Visualization : `Rosenbrock().visualize()`
+## Visualization
 
 Here is a link to a Desmos version we created (note: it is scaled for better visibility): https://www.desmos.com/3d/siewparbrw
+
+`Rosenbrock().visualize()`
 
 <img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo.png" width="1000">
 
