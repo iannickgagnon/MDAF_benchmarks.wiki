@@ -8,7 +8,7 @@ The default values $\(A = 20\)$, $\(B = 0.2\)$, and $\(C = 2\pi\)$, with $d$ rep
 
 ## Visualization
 
-Here is a link to a Desmos version I created : https://www.desmos.com/3d/jfqx9ev8fz
+Here is a link to a Desmos version we created : https://www.desmos.com/3d/jfqx9ev8fz
 
 `Ackley().visualize()`
 
