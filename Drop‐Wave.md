@@ -25,4 +25,4 @@ The Drop-Wave function is particularly useful for testing the robustness of opti
 
 ## Sources
 
-The Dropwave function is widely used in optimization research and literature. More information can be found in optimization textbooks and research papers.
+The oldest reference we could find is ([Molda & Smutnicki, 2005](https://marksmannet.com/RobertMarks/Classes/ENGR5358/Papers/functions.pdf)), but older ones may exist since the former is a review.
