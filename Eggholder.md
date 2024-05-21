@@ -6,7 +6,7 @@ $$ f(x, y) = -(y + 47) \sin\left(\sqrt{\left| \frac{x}{2} + (y + 47) \right|}\ri
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: [https://www.desmos.com/3d/zkjsc9pdn7)
+Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/zkjsc9pdn7
 
 `Eggholder().visualize()`
 
@@ -15,9 +15,8 @@ Here is a link to an interactive Desmos version we created: [https://www.desmos.
 ## Features
 
 1. **Multimodality**: The function has many local minima, making it difficult for optimization algorithms to find the global minimum.
-2. **Global minimum**: The global minimum is approximately $f(x^*, y^*) = -959.6407$ at $x^* \approx 512$, $y^* \approx 404.2319$.
+2. **Global minimum**: The global minimum is $f(x^*=<512, 404.2319>) = -959.6407$.
 3. **Search space**: Typically, the function is evaluated over the bounded region $[-512, 512]$ for both $x$ and $y$.
-4. **Complex landscape**: The Eggholder function's landscape is characterized by steep ridges and deep valleys, which pose significant challenges for optimization algorithms.
 
 ## Discussion
 
@@ -25,4 +24,10 @@ The Eggholder function is useful for evaluating the performance of optimization 
 
 ## Sources
 
-This function is commonly used in optimization literature and has been referenced in numerous studies and research papers focused on evaluating the efficiency and robustness of various optimization techniques.
+The exact origin of the Eggholder function is not well documented in the literature. The oldest reference we could find is the following : 
+
+_Zelinka, I. (2004). SOMA — Self-Organizing Migrating Algorithm. In: New Optimization Techniques in Engineering. Studies in Fuzziness and Soft Computing, vol 141. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-540-39930-8_7_
+
+Note that the previous article is not a primary source and that the author cites a website that is no longer working as the source.
+
+
