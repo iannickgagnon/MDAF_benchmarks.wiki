@@ -26,7 +26,7 @@ The Eggholder function is useful for evaluating the performance of optimization 
 
 The exact origin of the Eggholder function is not well documented in the literature. The oldest reference we could find is the following : 
 
-_Zelinka, I. (2004). SOMA — Self-Organizing Migrating Algorithm. In: New Optimization Techniques in Engineering. Studies in Fuzziness and Soft Computing, vol 141. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-540-39930-8_7_
+> Zelinka, I. (2004). SOMA — Self-Organizing Migrating Algorithm. In: New Optimization Techniques in Engineering. Studies in Fuzziness and Soft Computing, vol 141. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-540-39930-8_7
 
 Note that the previous article is not a primary source and that the author cites a website that is no longer working as the source.
 
