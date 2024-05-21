@@ -11,7 +11,7 @@ The MDAF implementation uses an inverted version (i.e., multiplied by -1) for mi
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: [https://www.desmos.com/calculator/franke-function](https://www.desmos.com/calculator/franke-function)
+Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/wrjpwp1cnv
 
 `Franke().visualize()`
 
@@ -19,17 +19,15 @@ Here is a link to an interactive Desmos version we created: [https://www.desmos.
 
 ## Features
 
-1. **Multimodality**: The Franke function has multiple peaks and valleys, making it useful for testing the ability of algorithms to fit complex surfaces.
-2. **Global minimum**: The global minimum varies depending on the region of evaluation, but the function is typically evaluated over the range $[0, 1]$ for both $x$ and $y$.
-3. **Search space**: The function is generally evaluated within the bounded region $[0, 1] \times [0, 1]$, which is the default domain.
-4. **Smoothness**: The Franke function is smooth and continuous, making it suitable for testing interpolation and regression methods.
+1. **Multimodality**: The inverted Franke function has two basins close to each other, making it a simple test for local minima avoidance.
+2. **Global minimum**: The global minima is $f(x^*=<0.2,0.2>)=-1.2185807.$
+3. **Search space**: The function is generally evaluated within the bounded region $[0, 1]$ for both $x$ and $y$.
+4. **Smoothness**: The Franke function is very smooth so it is a good initial test for gradient-based algorithms due to its simplicity.
 
 ## Discussion
 
-The Franke function is particularly useful for evaluating the performance of interpolation and surface fitting algorithms. Its combination of smooth peaks and valleys provides a challenging test case for algorithms designed to approximate complex surfaces. The function’s synthetic nature and well-defined mathematical properties make it a standard benchmark in the field of numerical analysis and computer graphics.
+It is commonly used as a test for interpolation and surface fitting functions, but we include it for its simplicity. It can serve as a follow-up to Sphere's ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Sphere)) unimodal landscape. Failures on this function indicate that the algorithm's exploration capabilities are weak.
 
 ## Sources
 
-The Franke function was introduced by Richard Franke in his 1979 paper titled _A Critical Comparison of Some Methods for Interpolation of Scattered Data_. It has since become a staple in the testing of surface fitting and interpolation algorithms due to its challenging yet well-understood characteristics.
-
-Franke's work has had a significant impact on the development of numerical methods and remains widely cited in the field. His original paper can be found in the journal "Mathematics of Computation."
+The Franke function was introduced by Richard Franke in his 1979 paper titled _A Critical Comparison of Some Methods for Interpolation of Scattered Data_ ([click here](https://core.ac.uk/reader/36727660)).
