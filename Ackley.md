@@ -17,7 +17,7 @@ Here is a link to an interactive Desmos version we created : https://www.desmos.
 ## Features
 
 1. **Multimodality**: The function has a large number of local minima, making it challenging for optimization algorithms to find the global minimum.
-2. **Global minimum**: The global minimum is located at $f(x^{*}=\<0,...,0\>\)=0$.
+2. **Global minimum**: The global minimum $f(x^{*}=\<0,...,0\>\)=0$.
 4. **Search space**: Typically, the function is evaluated over a bounded region, often $\[-32.768, 32.768\]$ for each dimension, which is also the default value.
 5. **Smoothness**: Despite its complexity, the function is smooth and differentiable, which is advantageous for gradient-based optimization methods.
 
