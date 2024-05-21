@@ -17,7 +17,7 @@ Here is a link to an interactive Desmos version we created (note: it is scaled f
 ## Features
 
 1. **Non-convexity**: The function has a narrow, curved valley containing the global minimum. Finding the valley is trivial, but converging to the global minimum is challenging.
-2. **Global minimum**: The global minimum is located at $f\(x^{*}=\<1,...,1\>\)=0$.
+2. **Global minimum**: The global minimum is $f\(x^{*}=\<1,...,1\>\)=0$.
 3. **Search space**: Typically, it is evaluated over $\[-5, 10\]$ for each dimension.
 4. **Smoothness**: The function is smooth and differentiable, which is advantageous for gradient-based optimization methods.
 
