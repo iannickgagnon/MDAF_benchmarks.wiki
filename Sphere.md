@@ -18,7 +18,7 @@ Here is a link to an interactive Desmos version we created : https://www.desmos.
 ## Features
 
 1. **Unimodality**: The function has a single global minimum, making it easier for optimization algorithms to find the optimal solution.
-2. **Global minimum**: The global minimum is located at $f(x^{*}=\<0,...,0\>\)=0$.
+2. **Global minimum**: The global minimum is $f(x^{*}=\<0,...,0\>\)=0$.
 3. **Search space**: Typically, it is evaluated over $\[-5.12, 5.12\]$ for each dimension.
 4. **Smoothness**: The function is smooth and differentiable, which is advantageous for gradient-based optimization methods.
 
