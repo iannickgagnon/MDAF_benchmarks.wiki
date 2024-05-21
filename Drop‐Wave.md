@@ -14,6 +14,10 @@ Here is a link to an interactive Desmos version we created: [Desmos Drop-Wave](h
 
 ![Drop-Wave](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/dropwave_demo.png)
 
+`Dropwave().visualize(plot_bounds=[(-1, 1), (-1, 1)])`
+
+![Drop-Wave](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/dropwave_demo_2.png)
+
 ## Features
 
 1. **Multimodality**: The cosine component introduces oscillations, which create numerous local minima and maxima, making it challenging for optimization algorithms to find the global minimum.
