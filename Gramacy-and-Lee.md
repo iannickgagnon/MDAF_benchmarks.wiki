@@ -15,15 +15,14 @@ Here is a link to an interactive Desmos version we created: https://www.desmos.c
 ## Features
 
 1. **Multimodality**: The function has multiple local minima, making it useful for testing optimization algorithms' ability to avoid local traps and find the global minimum.
-2. **Global minimum**: The global minimum occurs at $x \approx 0.548563444$, where $f(x) \approx -0.8690111349895003$.
+2. **Global minimum**: The global minimum occurs at $x^* \approx 0.548563444$, where $f(x^*) \approx -0.8690111349895003$.
 3. **Search space**: The function is typically evaluated over the interval $0.5 \leq x \leq 2.5$, which is the default value.
 4. **Smoothness**: The function is smooth and differentiable, making it suitable for gradient-based optimization methods.
-5. **Symmetry**: The function is asymmetric, with a steeper descent on one side of the global minimum and a gentler slope on the other.
 
 ## Discussion
 
-The Gramacy and Lee function is particularly useful for evaluating surrogate models and Bayesian optimization techniques due to its non-convex nature and multiple local minima. It presents a moderate challenge for optimization algorithms, making it a valuable benchmark for assessing their performance in exploring and exploiting the search space. The function's smoothness and differentiability are advantageous for methods that utilize gradient information.
+The Gramacy and Lee function was introduced in (Gramacy & Lee, 2012) in the context of surrogate modeling ([click here](https://en.wikipedia.org/wiki/Surrogate_model)). Its multimodal landscape makes it an interesting optimization problem, which is why it is included here.
 
 ## Sources
 
-This function was introduced by Gramacy and Lee in their paper titled _Cases for the nugget in modeling computer experiments_, published in 2012. The paper is available at: https://doi.org/10.1007/s11222-010-9224-x.
+This function was introduced by Gramacy and Lee in article paper titled _Cases for the nugget in modeling computer experiments_, published in 2012. The article is available at: https://doi.org/10.1007/s11222-010-9224-x.
