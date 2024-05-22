@@ -14,11 +14,15 @@ Here is a link to an interactive Desmos version we created: [https://www.desmos.
 
 <img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/griewank_demo.png" width="1000">
 
+`Griewank().visualize(plot_bounds=[(-5, 5), (-5, 5)])`
+
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/griewank_demo_2.png" width="1000">
+
 ## Features
 
 1. **Multimodality**: The function has many local minima, making it difficult for optimization algorithms to find the global minimum.
 2. **Global minimum**: The global minimum is $f(\vec{x} = <0,\cdots,0>) = 0$.
-3. **Search space**: The function is typically evaluated on the domain $-600 \leq x_i \leq 600$.
+3. **Search space**: The function is typically evaluated on the domain $-32.768 \leq x_i \leq 32.768$.
 
 ## Discussion
 
