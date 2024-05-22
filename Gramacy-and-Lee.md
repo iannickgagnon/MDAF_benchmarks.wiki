@@ -25,4 +25,4 @@ The Gramacy and Lee function was introduced in (Gramacy & Lee, 2012) in the cont
 
 ## Sources
 
-This function was introduced by Gramacy and Lee in article paper titled _Cases for the nugget in modeling computer experiments_, published in 2012. The article is available at: https://doi.org/10.1007/s11222-010-9224-x.
+This function was introduced by Gramacy and Lee in their article titled _Cases for the nugget in modeling computer experiments_, published in 2012. The article is available at: https://doi.org/10.1007/s11222-010-9224-x.
