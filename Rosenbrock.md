@@ -2,7 +2,7 @@
 
 The Rosenbrock function is a widely used benchmark for testing optimization algorithms. It is defined mathematically as:
 
-$$ f(\vec{x}) = \sum_{i=1}^{d-1} \left[ 100 (x_{i+1} - x_i^2)^2 + (x_i - 1)^2 \right] $$
+$$ \LARGE f(\vec{x}) = \sum_{i=1}^{d-1} \left[ 100 (x_{i+1} - x_i^2)^2 + (x_i - 1)^2 \right] $$
 
 Where $d$ corresponds to the number of dimensions (`Rosenbrock.dimensionality`) with a default value of 2.
 
