@@ -14,6 +14,10 @@ Here is a link to an interactive Desmos version we created (note: it is scaled f
 
 <img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo.png" width="1000">
 
+`Rosenbrock().visualize(plot_bounds=[(-3, 3), (-0.25, 1.25)])`
+
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo_2.png" width="1000">
+
 ## Features
 
 1. **Non-convexity**: The function has a narrow, curved valley containing the global minimum. Finding the valley is trivial, but converging to the global minimum is challenging.
