@@ -26,4 +26,4 @@ The Gramacy and Lee function is particularly useful for evaluating surrogate mod
 
 ## Sources
 
-This function was introduced by Gramacy and Lee in their paper titled _Cases for the nugget in modeling computer experiments_, published in 2012. The paper is available at: https://doi.org/10.1214/11-STS376.
+This function was introduced by Gramacy and Lee in their paper titled _Cases for the nugget in modeling computer experiments_, published in 2012. The paper is available at: https://doi.org/10.1007/s11222-010-9224-x.
