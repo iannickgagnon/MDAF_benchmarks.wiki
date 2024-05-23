@@ -3,7 +3,7 @@
 
 The Sphere function is a commonly used benchmark for testing optimization algorithms. It is defined mathematically as:
 
-$$ f(\vec{x}) = \sum_{i=1}^{d} a_i x_i^2 $$
+$$ \LARGE f(\vec{x}) = \sum_{i=1}^{d} a_i x_i^2 $$
 
 Where $d$ corresponds to the number of dimensions (`Sphere.dimensionality`) with a default value of 2. The $\vec a$ parameter is a $1\times d$ real-valued vector that we introduced for flexibility reasons. More specifically, if any $a_i$ is less than zero, saddle points appear, which represent a different optimization challenge. This can be seen in the interactive Desmos version linked below.
 
