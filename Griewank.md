@@ -8,7 +8,7 @@ where $d$ is the dimensionality (`Griewank.dimensionality`) of the input vector 
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/nkaboyl8cv
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/nkaboyl8cv
 
 `Griewank().visualize()`
 
