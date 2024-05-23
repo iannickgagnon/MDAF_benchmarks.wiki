@@ -11,7 +11,7 @@ The MDAF implementation uses an inverted version (i.e., multiplied by -1) for mi
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/wrjpwp1cnv
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/wrjpwp1cnv
 
 `Franke().visualize()`
 
