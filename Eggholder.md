@@ -6,7 +6,7 @@ $$ f(x, y) = -(y + 47) \sin\left(\sqrt{\left| \frac{x}{2} + (y + 47) \right|}\ri
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/zkjsc9pdn7
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/zkjsc9pdn7
 
 `Eggholder().visualize()`
 
