@@ -29,5 +29,4 @@ The Levy function is particularly useful for evaluating the performance of optim
 
 ## Sources
 
-1. Levy function reference in "A Review of Test Problems in Optimization" by Ali, M., & Torn, A. (2004). This paper provides a comprehensive review of various test functions used in optimization, including the Levy function. The original paper can be accessed through various academic databases.
-2. "Test Functions for Global Optimization" by R. B. Storn and K. Price, which includes detailed descriptions of the Levy function and other test problems used to benchmark optimization algorithms. This resource is available online at [https://www.ima.umn.edu/~arnold/disasters/gopt/test.html](https://www.ima.umn.edu/~arnold/disasters/gopt/test.html).
+> Levy, A. V., & Montalvo, A. (1985). The tunneling algorithm for the global minimization of functions. SIAM Journal on Scientific and Statistical Computing, 6(1), 15-29.
