@@ -16,7 +16,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/cz4xz
 
 1. **Multimodality**: The function’s landscape includes steep ridges and deep valleys, providing a significant challenge for optimization techniques.
 2. **Global minimum**: Due to the symmetry of the function and the default search space, there are four global minimums located at $(8.05502, 9.66459)$, $(-8.05502, 9.66459)$, $(8.05502, -9.66459)$ and $(-8.05502, -9.66459)$ where the function evaluates to $f(x^*)=-19.2085$.
-3. **Search space**: The function is typically evaluated over the domain $-10 \leq x, y \leq 10$.
+3. **Search space**: The function is typically evaluated over the domain $-10 \leq x_i \leq 10$.
 
 ## Discussion
 
@@ -24,4 +24,8 @@ The steep ridges and deep valleys of the function's surface make it a challengin
 
 ## Sources
 
-The Holder Table function is a synthetic function used widely in optimization literature and research. It is frequently referenced in studies focused on the development and testing of new optimization techniques.
+The Holder Table test function was introduced in the following article : 
+
+> Mishra, S. K. (2006). Some new test functions for global optimization and performance of repulsive particle swarm method. Available at SSRN 926132.
+
+It can be found here : https://papers.ssrn.com/sol3/papers.cfm?abstract_id=926132
