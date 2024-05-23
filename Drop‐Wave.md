@@ -8,7 +8,7 @@ The function is defined in a two-dimensional space, and is commonly evaluated ov
 
 ## Visualization : 
 
-Here is a link to an interactive Desmos version: [Desmos Drop-Wave](https://www.desmos.com/3d/djfs4gxf3i)
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/djfs4gxf3i
 
 `Dropwave().visualize()`
 
