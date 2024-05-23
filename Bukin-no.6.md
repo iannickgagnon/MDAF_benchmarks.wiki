@@ -9,7 +9,7 @@ The function is defined in a two-dimensional space, and is typically evaluated o
 
 ## Visualization
 
-Here is a link to an interactive Desmos version: [Desmos Bukin No. 6](https://www.desmos.com/3d/zccrgkwmpi)
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/zccrgkwmpi
 
 `Bukin6().visualize()`
 
