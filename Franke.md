@@ -2,10 +2,7 @@
 
 The Franke function is a synthetic test function commonly used for testing interpolation and surface fitting algorithms. It is defined mathematically as a sum of four exponentials:
 
-$$
-\LARGE
-f(x, y) = \frac{3}{4} e^{-\frac{(9x - 2)^2 + (9y - 2)^2}{4}} + \frac{3}{4} e^{-\frac{(9x + 1)^2}{49} - \frac{9y + 1}{10}} + \frac{1}{2} e^{-\frac{(9x - 7)^2 + (9y - 3)^2}{4}} - \frac{1}{5} e^{-(9x - 4)^2 - (9y - 7)^2}
-$$
+$$ \LARGE f(x, y) = \frac{3}{4} e^{-\frac{(9x - 2)^2 + (9y - 2)^2}{4}} + \frac{3}{4} e^{-\frac{(9x + 1)^2}{49} - \frac{9y + 1}{10}} + \frac{1}{2} e^{ \frac{(9x - 7)^2 + (9y - 3)^2}{4}} - \frac{1}{5} e^{-(9x - 4)^2 - (9y - 7)^2} $$
 
 The MDAF implementation uses an inverted version (i.e., multiplied by -1) for minimization purposes.
 
