@@ -29,7 +29,7 @@ plot_kwargs = {'cmap': 'hsv'}
 
 # Visualize the objective function
 foo.visualize(plot_2d_kwargs=plot_kwargs,
-              `plot_3d_kwargs=plot_kwargs)
+              plot_3d_kwargs=plot_kwargs)
 ```
 
 <img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/langermann_demo.png" width="1000">
@@ -48,6 +48,10 @@ The oscillatory nature of the function, with its exponential and cosine componen
 
 ## Sources
 
-
+The Langermann test function was introduced in the following article :
 
 > Adorio, E. P., & Diliman, U. (2005). Mvf-multivariate test functions library in c for unconstrained global optimization. Quezon City, Metro Manila, Philippines, 44.
+
+It can be found here : https://www.geocities.ws/eadorio/mvf.pdf
+
+**Note :** In the original article, it is called Langerman, not Langermann, but it is commonly referred to as Langermann.
