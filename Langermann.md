@@ -20,7 +20,6 @@ $$
 
 Here is a link to an interactive Desmos version: https://www.desmos.com/3d/ba2hgstckz
 
-
 ```python3
 # Instantiate objective function
 foo = Langermann()
@@ -39,8 +38,7 @@ foo.visualize(plot_2d_kwargs=plot_kwargs,
 
 1. **Multimodality**: The function has multiple local minima, making it challenging for optimization algorithms to locate the global minimum.
 2. **Global minimum**: The global minimum is difficult to define exactly due to the nature of the parameters, but the function typically has a minimum value in the specified domain.
-3. **Search space**: The function is generally evaluated within the bounded region \( 0 \leq x, y \leq 10 \).
-4. **Complexity**: The landscape of the function includes multiple peaks and valleys, providing a significant challenge for optimization techniques.
+3. **Search space**: The function is generally evaluated within the bounded region $0 \leq x_i \leq 10$.
 
 ## Discussion
 
