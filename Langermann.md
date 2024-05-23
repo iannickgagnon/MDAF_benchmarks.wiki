@@ -44,8 +44,6 @@ foo.visualize(plot_2d_kwargs=plot_kwargs,
 
 The Langermann function is particularly useful for evaluating the performance of optimization algorithms due to its complex and multimodal landscape. The presence of numerous local minima requires algorithms to effectively explore the search space to locate the global minimum. This makes the Langermann function a valuable test case for global optimization methods, particularly those that are designed to escape local optima and explore extensively.
 
-The oscillatory nature of the function, with its exponential and cosine components, creates a challenging environment for both gradient-based and heuristic optimization methods. Success in optimizing the Langermann function indicates robustness and efficiency in handling complex, multimodal optimization problems. The function is often used in comparative studies to benchmark the performance of different optimization algorithms, providing insights into their strengths and weaknesses.
-
 ## Sources
 
 The Langermann test function was introduced in the following article :
