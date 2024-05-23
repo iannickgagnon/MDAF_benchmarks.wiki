@@ -48,5 +48,6 @@ The oscillatory nature of the function, with its exponential and cosine componen
 
 ## Sources
 
-1. Langermann function reference in "A Review of Test Problems in Optimization" by Ali, M., & Torn, A. (2004). This paper provides a comprehensive review of various test functions used in optimization, including the Langermann function. The original paper can be accessed through various academic databases.
-2. "Test Functions for Global Optimization Algorithms" by Hedar, A. R., and Fukushima, M. This resource includes detailed information on the formulation and application of the Langermann function in the context of optimization research. It is available online at [http://www-optima.amp.i.kyoto-u.ac.jp/member/student/hedar/Hedar_files/TestGO.htm](http://www-optima.amp.i.kyoto-u.ac.jp/member/student/hedar/Hedar_files/TestGO.htm).
+
+
+> Adorio, E. P., & Diliman, U. (2005). Mvf-multivariate test functions library in c for unconstrained global optimization. Quezon City, Metro Manila, Philippines, 44.
