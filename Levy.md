@@ -29,4 +29,8 @@ The Levy function is particularly useful for evaluating the performance of optim
 
 ## Sources
 
+The Levy test function was introduced in the following article :
+
 > Levy, A. V., & Montalvo, A. (1985). The tunneling algorithm for the global minimization of functions. SIAM Journal on Scientific and Statistical Computing, 6(1), 15-29.
+
+It can be found here : https://epubs.siam.org/doi/abs/10.1137/0906002
