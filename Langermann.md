@@ -16,13 +16,22 @@ $$ \LARGE
 \end{bmatrix}
 $$
 
-The function is usually evaluated over the domain \( 0 \leq x, y \leq 10 \).
-
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: [https://www.desmos.com/calculator/langermann-function](https://www.desmos.com/calculator/langermann-function)
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/ba2hgstckz
 
-`Langermann().visualize()`
+
+```python3
+# Instantiate objective function
+foo = Langermann()
+
+# Define a common colormap
+plot_kwargs = {'cmap': 'hsv'}
+
+# Visualize the objective function
+foo.visualize(plot_2d_kwargs=plot_kwargs,
+              `plot_3d_kwargs=plot_kwargs)
+```
 
 <img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/langermann_demo.png" width="1000">
 
