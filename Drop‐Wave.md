@@ -2,7 +2,7 @@
 
 The Drop-Wave function is a commonly used benchmark for testing optimization algorithms. It is mathematically defined as:
 
-$$ f(x, y) = -\frac{1 + \cos(12 \sqrt{x^2 + y^2})}{0.5(x^2 + y^2) + 2} $$
+$$ \LARGE f(x, y) = -\frac{1 + \cos(12 \sqrt{x^2 + y^2})}{0.5(x^2 + y^2) + 2} $$
 
 The function is defined in a two-dimensional space, and is commonly evaluated over $x$ $\epsilon$ $[-5.12, 5.12]$, $y$ $\epsilon$ $[-5.12, 5.12]$.
 
