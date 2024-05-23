@@ -10,7 +10,7 @@ $$ \LARGE w_i = 1 + \frac{x_i - 1}{4}$$
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: [https://www.desmos.com/calculator/levy-function](https://www.desmos.com/calculator/levy-function)
+Here is a link to an interactive Desmos version we created: https://www.desmos.com/3d/a8jny6q7o9
 
 `Levy().visualize()`
 
