@@ -6,7 +6,7 @@ $$ \LARGE f(x) = \sin(10 \pi x) / (2x) + (x - 1)^4 $$
 
 ## Visualization
 
-Here is a link to an interactive Desmos version we created: https://www.desmos.com/calculator/nkhgpxg2az
+Here is a link to an interactive Desmos version: https://www.desmos.com/calculator/nkhgpxg2az
 
 `GramacyLee().visualize()`
 
