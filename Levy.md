@@ -19,15 +19,13 @@ Here is a link to an interactive Desmos version we created: [https://www.desmos.
 ## Features
 
 1. **Multimodality**: The function has numerous local minima, making it difficult for optimization algorithms to find the global minimum.
-2. **Global minimum**: The global minimum is \( f(\vec{x}^*) = 0 \) at \( \vec{x}^* = (1, 1, \ldots, 1) \).
-3. **Search space**: The function is generally evaluated within the bounded region \( -10 \leq x_i \leq 10 \).
-4. **Deceptive landscape**: The Levy function’s landscape is characterized by many local minima and a deceptive global minimum, providing a significant challenge for optimization techniques.
+2. **Global minimum**: The global minimum is $f(x^*=<1,\cdots,1>) = 0$.
+3. **Search space**: The function is generally evaluated within the bounded region $-10 \leq x_i \leq 10$.
+
 
 ## Discussion
 
 The Levy function is particularly useful for evaluating the performance of optimization algorithms due to its complex and multimodal landscape. The presence of numerous local minima requires algorithms to effectively explore the search space to locate the global minimum. This makes the Levy function a valuable test case for global optimization methods, particularly those that are designed to escape local optima and explore extensively.
-
-The function’s complex, oscillatory nature with many deceptive local minima makes it a challenging problem for both gradient-based and heuristic optimization methods. Success in optimizing the Levy function indicates robustness and efficiency in handling complex, multimodal optimization problems. The function is often used in comparative studies to benchmark the performance of different optimization algorithms, providing insights into their strengths and weaknesses.
 
 ## Sources
 
