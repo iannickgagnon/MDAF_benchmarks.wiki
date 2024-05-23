@@ -2,7 +2,7 @@
 
 The Bukin function No. 6 function is part of a group of functions (see Sources) and is a well-known benchmark for testing optimization algorithms. It is mathematically defined as:
 
-$$ f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
+$$ \LARGE f(x, y) = 100 \sqrt{|y - 0.01x^2|} + 0.01 |x + 10| $$
 
 The function is defined in a two-dimensional space, and is typically evaluated over $x$ $\epsilon$ $[-15, 5]$, $y$ $\epsilon$ $[-3, 3]$.
 
