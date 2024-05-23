@@ -2,7 +2,7 @@
 
 The Ackley function is a widely used benchmark for testing optimization algorithms due to its rugged landscape with many local minima. It is defined mathematically as:
 
-$$ f(\vec{x}) = -A \exp\left(-B \sqrt{\frac{1}{d} \sum_{i=1}^{d} x_i^2}\right) - \exp\left(\frac{1}{d} \sum_{i=1}^{d} \cos(C x_i)\right) + A + \exp(1) $$
+$$ \LARGE f(\vec{x}) = -A \exp\left(-B \sqrt{\frac{1}{d} \sum_{i=1}^{d} x_i^2}\right) - \exp\left(\frac{1}{d} \sum_{i=1}^{d} \cos(C x_i)\right) + A + \exp(1) $$
 
 The default values $\(A = 20\)$, $\(B = 0.2\)$, and $\(C = 2\pi\)$, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Ackley.dimensionality`) is 2.
 
