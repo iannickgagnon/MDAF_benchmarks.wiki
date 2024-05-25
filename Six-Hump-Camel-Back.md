@@ -28,4 +28,4 @@ The Six Hump Camel Back function is useful for evaluating the performance of opt
 
 ## Sources
 
-The Six Hump Camel Back function was introduced by D. J. Beale in 1970. It has since been widely used as a standard benchmark in the field of optimization.
+The oldest reference we could find is ([Molda & Smutnicki, 2005](https://marksmannet.com/RobertMarks/Classes/ENGR5358/Papers/functions.pdf)), but older ones may exist since the former is a review.
