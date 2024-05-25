@@ -13,7 +13,7 @@ Even though they are not explicitly cited in the text, the following websites co
 * **Global Optimization Test Functions Index** : https://infinity77.net/global_optimization/test_functions.html
 * **Al-Roomi's Benchmark Functions** : https://www.al-roomi.org/benchmarks
 
-Finally, the content of this Wiki has been revised with the help of generative artificial intelligence tools such as ChatGPT and Copilot.
+Finally, the content of this Wiki has been revised with the help of generative artificial intelligence tools such as ChatGPT and Copilot for clarity and readability.
 
 # Reference guide
 
