@@ -2,13 +2,13 @@
 
 The Styblinski-Tang function is a well-known benchmark for testing optimization algorithms due to its complex landscape with multiple local minima. It is defined mathematically as:
 
-$$ f(\vec{x}) = \frac{1}{2} \sum_{i=1}^{d} \left(x_i^4 - 16x_i^2 + 5x_i\right) $$
+$$ \LARGE f(\vec{x}) = \frac{1}{2} \sum_{i=1}^{d} \left(x_i^4 - 16x_i^2 + 5x_i\right) $$
 
-with \(d\) representing the dimensionality of the input vector \(\vec{x}\). The default dimensionality (`StyblinskiTang.dimensionality`) is 2.
+with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`StyblinskiTang.dimensionality`) is 2.
 
 ## Visualization
 
-Here is a link to an interactive Desmos version: https://www.desmos.com/calculator/zjtadxl5cu
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/eb6rnxnwmk
 
 `StyblinskiTang().visualize()`
 
@@ -17,9 +17,8 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/calculat
 ## Features
 
 1. **Multimodality**: The function has multiple local minima, creating a challenging optimization landscape.
-2. **Global minimum**: The global minimum for the function is located at \(x^* = (-2.903534, ..., -2.903534)\), with the function value at the global minimum being approximately \(f(x^*) \approx -39.16617d\).
-3. **Search space**: Typically, the function is evaluated over the bounded region \([-5, 5]\) for each dimension, which is also the default value.
-4. **Symmetry**: The function is symmetric and the local minima are uniformly distributed, making it an interesting test case for symmetric optimization problems.
+2. **Global minimum**: The global minimum for the function is $f(x^* = <-2.903534, ..., -2.903534> = -39.16617$.
+3. **Search space**: Typically, the function is evaluated over the bounded region $[-5, 5]$ for each dimension, which is also the default value.
 
 ## Discussion
 
@@ -27,4 +26,9 @@ The Styblinski-Tang function is useful for evaluating the performance of optimiz
 
 ## Sources
 
-The Styblinski-Tang function was introduced by M. A. Styblinski and T. Tang in their 1990 paper titled "Experiments in nonconvex optimization: Stochastic approximation with function smoothing and simulated annealing," published in Neural Networks. More detailed information can be found in optimization repositories and academic resources such as the [Virtual Library of Simulation Experiments](https://www.sfu.ca/~ssurjano/stybtang.html) and [R Documentation](https://search.r-project.org/CRAN/refmans/EmiR/html/styblinski_tang_func.html).
+The function was introduced in the following article : 
+
+> Styblinski, M. A., & Tang, T. S. (1990). Experiments in nonconvex optimization: stochastic approximation with function smoothing and simulated annealing. Neural Networks, 3(4), 467-483.
+
+It is available here : https://www.sciencedirect.com/science/article/pii/089360809090029K
+
