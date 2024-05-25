@@ -6,11 +6,15 @@ $$ \LARGE f(x, y) = \left(4 - 2.1x^2 + \frac{x^4}{3}\right)x^2 + xy + \left(-4 +
 
 ## Visualization
 
-Here is a link to an interactive Desmos version: https://www.desmos.com/calculator/oc0z2wuk4d
+Here is a link to an interactive Desmos version: https://www.desmos.com/3d/bx4eexcurg
 
 `SixHumpCamelBack().visualize()`
 
 <img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/six_hump_camel_back_demo.png" width="1000">
+
+`SixHumpCamelBack().visualize(plot_bounds=[(-1, 1), (-1, 1)])`
+
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/six_hump_camel_back_demo_2.png" width="1000">
 
 ## Features
 
