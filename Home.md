@@ -7,11 +7,11 @@ This project represents the efforts of a single individual, and as such, it may 
 
 # Disclosure
 
-Even though they are not explicitly cited in the text, the following websites constitutethe main sources of inspiration :
+Even though they are not explicitly cited in the text, the following websites constitute the main sources of inspiration :
 
-* Simon Fraser University's Virtual Library of Simulation Experiments : https://www.sfu.ca/~ssurjano/index.html
-* Global Optimization Test Functions Index : https://infinity77.net/global_optimization/test_functions.html
-* Al-Roomi's Benchmark Functions : https://www.al-roomi.org/benchmarks
+* **Simon Fraser University's Virtual Library of Simulation Experiments** : https://www.sfu.ca/~ssurjano/index.html
+* **Global Optimization Test Functions Index** : https://infinity77.net/global_optimization/test_functions.html
+* **Al-Roomi's Benchmark Functions** : https://www.al-roomi.org/benchmarks
 
 Finally, I would like to add that the content of this Wiki has been revised with the help of generative artificial intelligence tools such as ChatGPT and Copilot. 
 
