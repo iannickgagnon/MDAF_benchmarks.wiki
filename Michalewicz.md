@@ -17,9 +17,8 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/lwyzd
 ## Features
 
 1. **Multimodality**: The function has a large number of local minima, making it challenging for optimization algorithms to find the global minimum.
-2. **Global minimum**: The location of the global minimum varies with the dimensionality \(d\) and the parameter \(m\). For instance, in 2 dimensions with \(m = 10\), the global minimum is approximately \(f(x^*) \approx -1.8013\).
-3. **Search space**: Typically, the function is evaluated over the bounded region \(0 \leq x_i \leq \pi\) for each dimension, which is also the default value.
-4. **Non-separability**: The function's terms are interdependent, making it difficult to decompose into simpler sub-problems.
+2. **Global minimum**: The location of the global minimum varies with the dimensionality \(d\) and the parameter \(m\). For instance, in 2 dimensions with $\(m = 10\)$, the global minimum is approximately $f(x^*=<2.20, 1.57>) = -1.8013$.
+3. **Search space**: Typically, the function is evaluated over the bounded region $0 \leq x_i \leq \pi$ for each dimension, which is also the default value.
 
 ## Discussion
 
@@ -27,4 +26,7 @@ The Michalewicz function is useful for evaluating the performance of optimizatio
 
 ## Sources
 
-The Michalewicz function was introduced by Zbigniew Michalewicz, a well-known researcher in the field of evolutionary computation and optimization. His contributions have significantly impacted the development of modern optimization techniques. More information about his work can be found on his [personal homepage](https://www.cs.adelaide.edu.au/~zbyszek/).
+The function was introduced by Zbigniew Michalewicz, a well-known researcher in the field of evolutionary computation in the following book : 
+
+> Zbigniew, M. (1996). Genetic algorithms+ data structures= evolution programs. Computational statistics, 24, 372-373.
+
