@@ -27,4 +27,6 @@ The Rastrigin function is useful for evaluating the performance of optimization 
 
 ## Sources
 
-The Rastrigin function was introduced by L. A. Rastrigin in his paper titled "Systems of extremal control," published in 1974. His work has since been widely referenced in the field of optimization and has become a standard benchmark for testing optimization algorithms. More information about this function can be found on various academic and optimization resources, such as the [Virtual Library of Simulation Experiments](https://www.sfu.ca/~ssurjano/rastr.html) and [Alroomi's Benchmark Functions](http://www.al-roomi.org/benchmarks/unconstrained/2-dimensions/83-rastrigin-s-function)&#8203;:citation[【oaicite:1】]&#8203;&#8203;:citation[【oaicite:0】]&#8203;.
+The Rastrigin function was introduced by L. A. Rastrigin in his paper titled _Systems of extremal control_, published in 1974. His work has since been widely referenced in the field of optimization and has become a standard benchmark for testing optimization algorithms.
+
+An accessible reference is simply its Wikipedia page : https://en.wikipedia.org/wiki/Rastrigin_function
