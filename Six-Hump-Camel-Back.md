@@ -19,9 +19,8 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/bx4ee
 ## Features
 
 1. **Multimodality**: The function has six local minima, which makes it challenging for optimization algorithms to find the global minima.
-2. **Global minima**: There are two global minima located at \((x, y) \approx (\pm 0.0898, \mp 0.7126)\), with a function value of approximately \(-1.0316\).
-3. **Search space**: Typically, the function is evaluated over the bounded region \([-3, 3]\) for \(x\) and \([-2, 2]\) for \(y\).
-4. **Complexity**: The combination of polynomial terms and the mixed \(xy\) term contributes to the function's complexity and multiple local minima.
+2. **Global minima**: There are two global minima located at $f(x^*=<0.0898, 0.7126>)\approx-1.0316$.
+3. **Search space**: Typically, the function is evaluated over the bounded region $x$ $\epsilon$ $[-3, 3]$, $y$ $\epsilon$ $[-2, 2]$.
 
 ## Discussion
 
@@ -29,4 +28,4 @@ The Six Hump Camel Back function is useful for evaluating the performance of opt
 
 ## Sources
 
-The Six Hump Camel Back function was introduced by D. J. Beale in 1970. It has since been widely used as a standard benchmark in the field of optimization. More information about this function can be found on various academic and optimization resources, such as the [Virtual Library of Simulation Experiments](https://www.sfu.ca/~ssurjano/camel6.html) and [Alroomi's Benchmark Functions](http://www.al-roomi.org/benchmarks/unconstrained/2-dimensions/56-six-hump-camel-back-function)&#8203;:citation[【oaicite:1】]&#8203;&#8203;:citation[【oaicite:0】]&#8203;.
+The Six Hump Camel Back function was introduced by D. J. Beale in 1970. It has since been widely used as a standard benchmark in the field of optimization.
