@@ -1,1 +1,1 @@
-Hello! Welcome to the MDAF-objective-function wiki!
+This is the Home page of `MDAF-objective-function`'s wiki.
