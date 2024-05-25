@@ -12,7 +12,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/lwyzd
 
 `Michalewicz().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/michalewicz_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/michalewicz_demo.png" width="1000">
 
 ## Features
 
