@@ -21,4 +21,4 @@ This is the Home page of `MDAF-objective-function`'s Wiki. It contains the follo
 
 * User guide
 * Contribution guide
-* Built-in objective functions reference
+* API reference
