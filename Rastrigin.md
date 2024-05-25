@@ -4,7 +4,7 @@ The Rastrigin function is a widely used benchmark for testing optimization algor
 
 $$ \LARGE f(\vec{x}) = A d + \sum_{i=1}^{d} \left[x_i^2 - A \cos(2\pi x_i)\right] $$
 
-The default value of \(A = 10\), with \(d\) representing the dimensionality of the input vector \(\vec{x}\). The default dimensionality (`Rastrigin.dimensionality`) is 2.
+The default $A$ is 10, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Rastrigin.dimensionality`) is 2.
 
 ## Visualization
 
@@ -17,8 +17,8 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/btojw
 ## Features
 
 1. **Multimodality**: The function has a large number of local minima, making it challenging for optimization algorithms to find the global minimum.
-2. **Global minimum**: The global minimum is located at \(f(x^*) = 0\) when \(x_i = 0\) for all \(i\).
-3. **Search space**: Typically, the function is evaluated over the bounded region \([-5.12, 5.12]\) for each dimension, which is also the default value.
+2. **Global minimum**: The global minimum is located at $f(x^*=<0,...,0>) = 0$.
+3. **Search space**: Typically, the function is evaluated over the bounded region $[-5.12, 5.12]$ for each dimension, which is also the default value.
 4. **Periodic nature**: The cosine term introduces a periodic aspect to the function, contributing to its complexity and numerous local minima.
 
 ## Discussion
