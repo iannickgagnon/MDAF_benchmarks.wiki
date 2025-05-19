@@ -17,12 +17,17 @@ DropWave
 ...
 ```
 
-# Importing objective functions
+# Visualizing objective functions
 
 Each `ObjectiveFunction` class provides a `.visualize()` method for quick 2D/3D visualizations:
 
-```python3
-from MDAF_objective_functions import StyblinskiTang
-
-StyblinskiTang().visualize()
+```cmd
+>>> from MDAF_objective_functions import Bukin6
+>>> Bukin6().visualize()
 ```
+
+The previous commands will generate the following interactive graph:
+
+<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/bukin6_demo.png?raw=true" alt="Bukin No. 6" width="850"/>
+
+**Note:** The star (⭐) symbol represents the global minimum.
