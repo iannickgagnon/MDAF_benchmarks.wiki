@@ -4,7 +4,7 @@ The Michalewicz function is a commonly used benchmark for testing optimization a
 
 $$ \LARGE f(\vec{x}) = -\sum_{i=1}^{d} \sin(x_i) \left(\sin\left(\frac{i x_i^2}{\pi}\right)\right)^{2m} $$
 
-The $m$ parameter has a default value of 10, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Michalewicz.dimensionality`) is 2.
+The $m$ parameter has a default value of 10, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Michalewicz.ndim`) is 2.
 
 ## Visualization
 
