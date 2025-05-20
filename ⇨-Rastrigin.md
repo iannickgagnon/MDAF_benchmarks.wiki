@@ -4,7 +4,7 @@ The Rastrigin function is a widely used benchmark for testing optimization algor
 
 $$ \LARGE f(\vec{x}) = A d + \sum_{i=1}^{d} \left[x_i^2 - A \cos(2\pi x_i)\right] $$
 
-The default $A$ is 10, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Rastrigin.dimensionality`) is 2.
+The default $A$ is 10, with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`Rastrigin.ndim`) is 2.
 
 ## Visualization
 
