@@ -4,7 +4,7 @@ The Griewank function is commonly used to test optimization algorithms. It has m
 
 $$ \LARGE f(\vec{x}) = 1 + \frac{1}{4000} \sum_{i=1}^{d} x_i^2 - \prod_{i=1}^{d} \cos\left(\frac{x_i}{\sqrt{i}}\right) $$
 
-where $d$ is the dimensionality (`Griewank.dimensionality`) of the input vector $\vec{x}$.
+where $d$ is the dimensionality (`Griewank.ndim`) of the input vector $\vec{x}$.
 
 ## Visualization
 
