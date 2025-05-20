@@ -4,7 +4,7 @@ The Styblinski-Tang function is a well-known benchmark for testing optimization 
 
 $$ \LARGE f(\vec{x}) = \frac{1}{2} \sum_{i=1}^{d} \left(x_i^4 - 16x_i^2 + 5x_i\right) $$
 
-with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`StyblinskiTang.dimensionality`) is 2.
+with $d$ representing the dimensionality of the input vector $\vec{x}$. The default dimensionality (`StyblinskiTang.ndim`) is 2.
 
 ## Visualization
 
