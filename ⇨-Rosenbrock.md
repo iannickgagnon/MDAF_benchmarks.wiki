@@ -4,7 +4,7 @@ The Rosenbrock function is a widely used benchmark for testing optimization algo
 
 $$ \LARGE f(\vec{x}) = \sum_{i=1}^{d-1} \left[ 100 (x_{i+1} - x_i^2)^2 + (x_i - 1)^2 \right] $$
 
-Where $d$ corresponds to the number of dimensions (`Rosenbrock.dimensionality`) with a default value of 2.
+Where $d$ corresponds to the number of dimensions (`Rosenbrock.ndim`) with a default value of 2.
 
 ## Visualization
 
