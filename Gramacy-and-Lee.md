@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/gramacy_and_lee.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/gramacy_and_lee.py)]
 
 The Gramacy and Lee function is a benchmark problem for testing optimization algorithms, particularly those used for surrogate modeling and Bayesian optimization. It is defined mathematically as:
 
@@ -10,7 +10,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/calculat
 
 `GramacyLee().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/gramacy_and_lee_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/gramacy_and_lee_demo.png" width="1000">
 
 ## Features
 
