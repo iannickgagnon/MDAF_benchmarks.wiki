@@ -12,7 +12,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/wrjpw
 
 `Franke().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/franke_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarksn/main/doc/img/franke_demo.png" width="1000">
 
 ## Features
 
@@ -23,7 +23,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/wrjpw
 
 ## Discussion
 
-It is commonly used as a test for interpolation and surface fitting functions, but we include it for its simplicity. It can serve as a follow-up to Sphere's ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Sphere)) unimodal landscape. Failures on this function indicate that the algorithm's exploration capabilities are weak.
+It is commonly used as a test for interpolation and surface fitting functions, but we include it for its simplicity. It can serve as a follow-up to Sphere's ([click here](https://github.com/iannickgagnon/MDAF_benchmarks/wiki/Sphere)) unimodal landscape. Failures on this function indicate that the algorithm's exploration capabilities are weak.
 
 ## Sources
 
