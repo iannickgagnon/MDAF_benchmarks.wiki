@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/six_hump_camel_back.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/six_hump_camel_back.py)]
 
 The Six Hump Camel Back function is a well-known benchmark for testing optimization algorithms due to its complex landscape with multiple local minima and two global minima. It is defined mathematically as:
 
@@ -10,11 +10,11 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/bx4ee
 
 `SixHumpCamelBack().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/six_hump_camel_back_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/six_hump_camel_back_demo.png" width="1000">
 
 `SixHumpCamelBack().visualize(plot_bounds=[(-1, 1), (-1, 1)])`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/six_hump_camel_back_demo_2.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/six_hump_camel_back_demo_2.png" width="1000">
 
 ## Features
 
