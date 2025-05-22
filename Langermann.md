@@ -32,7 +32,7 @@ foo.visualize(plot_2d_kwargs=plot_kwargs,
               plot_3d_kwargs=plot_kwargs)
 ```
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/langermann_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/langermann_demo.png" width="1000">
 
 ## Features
 
