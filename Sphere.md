@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/sphere.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/sphere.py)]
 
 
 The Sphere function is a commonly used benchmark for testing optimization algorithms. It is defined mathematically as:
@@ -13,7 +13,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/wnvkp
 
 `Sphere().visualize()`
 
-<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/sphere_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/sphere_demo.png" width="1000">
 
 ## Features
 
