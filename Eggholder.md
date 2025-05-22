@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/eggholder.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/eggholder.py)]
 
 The Eggholder function is a challenging optimization problem with a complex landscape, making it a popular benchmark for testing optimization algorithms. It is defined mathematically as:
 
@@ -10,7 +10,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/zkjsc
 
 `Eggholder().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/eggholder_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/eggholder_demo.png" width="1000">
 
 ## Features
 
