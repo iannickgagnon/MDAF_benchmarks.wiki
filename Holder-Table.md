@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/holder_table.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/holder_table.py)]
 
 The Holder Table function is a commonly used benchmark for testing optimization algorithms due to its highly rugged landscape with multiple local minima. It is defined mathematically as:
 
@@ -10,7 +10,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/cz4xz
 
 `HolderTable().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/holder_table_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/holder_table_demo.png" width="1000">
 
 ## Features
 
