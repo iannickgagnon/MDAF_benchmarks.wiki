@@ -14,7 +14,7 @@ Here is a link to an interactive Desmos version we created: https://www.desmos.c
 
 `Levy().visualize()`
 
-<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF-objective-function/main/doc/img/levy_demo.png" width="1000">
+<img src="https://raw.githubusercontent.com/iannickgagnon/MDAF_benchmarks/main/doc/img/levy_demo.png" width="1000">
 
 ## Features
 
