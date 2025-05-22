@@ -13,7 +13,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/zccrg
 
 `Bukin6().visualize()`
 
-![Bukin No. 6](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/bukin6_demo.png)
+![Bukin No. 6](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/bukin6_demo.png)
 
 ## Features
 
@@ -23,10 +23,10 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/zccrg
 
 ## Discussion
 
-This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF-objective-function/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's seesaw-like ups and downs, which can easily trap greedy algorithms.
+This function poses a similar challenge as Rosenbrock ([click here](https://github.com/iannickgagnon/MDAF_benchmarks/wiki/Rosenbrock)) with it's narrow valley which is easy to find, but difficult to navigate. While Rosenbrock's valley is challenging because of it's near-zero gradient, Bukin no.6's is challenging because of it's seesaw-like ups and downs, which can easily trap greedy algorithms.
 
 Finally, the position of it's global minimum (i.e., $\<-10,1\>$) naturally diminishes the impact of the origin bias that some PSO-inspired algorithms tend to show.
 
 ## Sources
 
-Historical information about the Bukin family of functions does not appear to be readily available in the Enlish-speaking literature. However, it can be traced back to a 1997 article by a Russian scientist named A. D. Bukin titled _New Minimization Strategy for Non-Smooth Functions_ : [Bukin (1997).pdf](https://github.com/iannickgagnon/MDAF-objective-function/files/15376990/Bukin.1997.pdf)
+Historical information about the Bukin family of functions does not appear to be readily available in the Enlish-speaking literature. However, it can be traced back to a 1997 article by a Russian scientist named A. D. Bukin titled _New Minimization Strategy for Non-Smooth Functions_ : [Bukin (1997).pdf](https://github.com/iannickgagnon/MDAF_benchmarks/files/15376990/Bukin.1997.pdf)
