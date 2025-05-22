@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/michalewicz.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/michalewicz.py)]
 
 The Michalewicz function is a commonly used benchmark for testing optimization algorithms due to its steep valleys and ridges, which create a challenging search space. It is defined mathematically as:
 
@@ -12,7 +12,7 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/lwyzd
 
 `Michalewicz().visualize()`
 
-<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/michalewicz_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/michalewicz_demo.png" width="1000">
 
 ## Features
 
