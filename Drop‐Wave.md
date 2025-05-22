@@ -1,4 +1,4 @@
-## Description [[view source](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/src/objective_functions/subclasses/dropwave.py)]
+## Description [[view source](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/src/objective_functions/subclasses/dropwave.py)]
 
 The Drop-Wave function is a commonly used benchmark for testing optimization algorithms. It is mathematically defined as:
 
@@ -12,11 +12,11 @@ Here is a link to an interactive Desmos version: https://www.desmos.com/3d/djfs4
 
 `Dropwave().visualize()`
 
-![Drop-Wave](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/dropwave_demo.png)
+![Drop-Wave](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/dropwave_demo.png)
 
 `Dropwave().visualize(plot_bounds=[(-1, 1), (-1, 1)])`
 
-![Drop-Wave](https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/dropwave_demo_2.png)
+![Drop-Wave](https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/dropwave_demo_2.png)
 
 ## Features
 
