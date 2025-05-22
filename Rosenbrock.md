@@ -12,11 +12,11 @@ Here is a link to an interactive Desmos version (note: it is scaled for better v
 
 `Rosenbrock().visualize()`
 
-<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/rosenbrock_demo.png" width="1000">
 
 `Rosenbrock().visualize(plot_bounds=[(-3, 3), (-0.25, 1.25)])`
 
-<img src="https://github.com/iannickgagnon/MDAF-objective-function/blob/main/doc/img/rosenbrock_demo_2.png" width="1000">
+<img src="https://github.com/iannickgagnon/MDAF_benchmarks/blob/main/doc/img/rosenbrock_demo_2.png" width="1000">
 
 ## Features
 
@@ -33,6 +33,6 @@ Finally, the position of it's global minimum (i.e., $\<1,...,1\>$) naturally dim
 
 ## Sources
 
-It was introduced by Howard H. Rosenbrock ([short biography](https://en.wikipedia.org/wiki/Howard_Harry_Rosenbrock)) in his 1960 article titled _An Automatic Method for finding the Greatest or Least Value of a Function_. We make this article available here with the publisher's permission : [Rosenbrock (1960).pdf](https://github.com/iannickgagnon/MDAF-objective-function/files/15370656/Rosenbrock.1960.pdf)
+It was introduced by Howard H. Rosenbrock ([short biography](https://en.wikipedia.org/wiki/Howard_Harry_Rosenbrock)) in his 1960 article titled _An Automatic Method for finding the Greatest or Least Value of a Function_. We make this article available here with the publisher's permission : [Rosenbrock (1960).pdf](https://github.com/iannickgagnon/MDAF_benchmarks/files/15370656/Rosenbrock.1960.pdf)
 
 Another worthwhile reference is simply it's Wikipedia page : https://en.wikipedia.org/wiki/Rosenbrock_function
